@@ -1,0 +1,73 @@
+site_name: Password Generator using Backtracking
+site_description: Password Generator using Backtracking Documentation
+site_author: Ridesha Khadka
+site_url: https://github.com/rk833/Password-Generation-using-Recursive-backtracking-with-pruning
+
+theme:
+  name: material
+  language: en
+
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: pink
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: deep purple
+      accent: pink
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: ["src", "."]
+          options:
+            show_source: true
+            show_root_heading: true
+            show_root_full_path: false
+            separate_signature: true
+
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.details
+  - attr_list
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Algorithm Overview: algorithm.md
+  - Implementation: implementation.md
+  - Main Program: main.md
+  - Password Generator: password_generator.md
+  - Efficiency Analysis: efficiency.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/rk833/Password-Generation-using-Recursive-backtracking-with-pruning
+
+extra_css:
+  - styles/extra.css
